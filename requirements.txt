@@ -1,0 +1,7 @@
+# Laptop side only (analysis and simulation). The ESP32 code uses MicroPython built-ins.
+numpy
+scipy
+pandas
+matplotlib
+# optional: copy files to and from the board from the command line
+mpremote

@@ -1,0 +1,67 @@
+SIM01: sigma touch 2.36 deg vs touch+vision 1.57 deg (ratio 0.67; below 1 means the second is more precise)
+SIM02: sigma touch 1.05 deg vs touch+vision 1.41 deg (ratio 1.34; below 1 means the second is more precise)
+SIM03: sigma touch 2.60 deg vs touch+vision 3.09 deg (ratio 1.19; below 1 means the second is more precise)
+SIM04: sigma touch 2.12 deg vs touch+vision 3.53 deg (ratio 1.66; below 1 means the second is more precise)
+SIM05: sigma touch 4.48 deg vs touch+vision 2.36 deg (ratio 0.53; below 1 means the second is more precise)
+SIM06: sigma touch 3.01 deg vs touch+vision 2.69 deg (ratio 0.89; below 1 means the second is more precise)
+SIM07: sigma touch 1.86 deg vs touch+vision 0.13 deg (ratio 0.07; below 1 means the second is more precise)
+SIM08: sigma touch 2.45 deg vs touch+vision 2.71 deg (ratio 1.11; below 1 means the second is more precise)
+SIM09: sigma touch 1.00 deg vs touch+vision 2.81 deg (ratio 2.81; below 1 means the second is more precise)
+SIM10: sigma touch 2.31 deg vs touch+vision 3.84 deg (ratio 1.66; below 1 means the second is more precise)
+SIM11: sigma touch 1.75 deg vs touch+vision 1.93 deg (ratio 1.11; below 1 means the second is more precise)
+SIM12: sigma touch 2.27 deg vs touch+vision 2.55 deg (ratio 1.12; below 1 means the second is more precise)
+SIM13: sigma touch 5.83 deg vs touch+vision 1.92 deg (ratio 0.33; below 1 means the second is more precise)
+SIM14: sigma touch 1.11 deg vs touch+vision 2.65 deg (ratio 2.38; below 1 means the second is more precise)
+SIM15: sigma touch 0.05 deg vs touch+vision 1.82 deg (ratio 36.39; below 1 means the second is more precise)
+SIM16: sigma touch 2.19 deg vs touch+vision 2.05 deg (ratio 0.93; below 1 means the second is more precise)
+SIM17: sigma touch 2.67 deg vs touch+vision 2.36 deg (ratio 0.89; below 1 means the second is more precise)
+SIM18: sigma touch 2.67 deg vs touch+vision 2.36 deg (ratio 0.89; below 1 means the second is more precise)
+SIM19: sigma touch 1.91 deg vs touch+vision 1.89 deg (ratio 0.99; below 1 means the second is more precise)
+SIM20: sigma touch 2.30 deg vs touch+vision 2.77 deg (ratio 1.20; below 1 means the second is more precise)
+participant    condition  trials  no_response  flagged_rt  used  mu_deg  mu_lo  mu_hi  sigma_deg  sigma_lo  sigma_hi  threshold75_deg  lapse  median_rt_ms  servo_error_median_deg  servo_error_max_deg
+      SIM01        touch      64            0           0    64   -0.60  -1.84   0.52       2.36      0.05      3.88             1.59   0.05         695.0                    0.17                 0.64
+      SIM01 touch+vision      64            0           0    64   -0.70  -1.54   0.20       1.57      0.10      1.99             1.06   0.00         607.0                    0.16                 0.58
+      SIM02        touch      64            1           0    63    0.34  -0.97   1.41       1.05      0.05      2.38             0.71   0.02         576.0                    0.16                 0.77
+      SIM02 touch+vision      64            0           0    64   -0.05  -0.85   0.99       1.41      0.05      1.77             0.95   0.00         527.5                    0.17                 0.77
+      SIM03        touch      64            2           0    62   -0.20  -1.88   0.84       2.60      0.05      3.41             1.76   0.00         693.5                    0.16                 0.52
+      SIM03 touch+vision      64            0           0    64    0.90  -0.08   2.17       3.09      1.33      4.46             2.08   0.00         667.5                    0.13                 0.68
+      SIM04        touch      64            1           0    63    0.78  -0.06   1.68       2.12      0.34      3.33             1.43   0.00         635.0                    0.16                 0.49
+      SIM04 touch+vision      64            0           0    64    0.82  -1.05   2.74       3.53      0.14      4.15             2.38   0.00         628.0                    0.20                 0.74
+      SIM05        touch      64            0           0    64    1.00  -0.30   2.13       4.48      0.69      6.50             3.02   0.00         790.0                    0.16                 0.45
+      SIM05 touch+vision      64            0           0    64    0.15  -1.05   1.35       2.36      0.05      3.29             1.59   0.00         707.5                    0.18                 0.90
+      SIM06        touch      64            0           0    64    0.43  -0.91   1.30       3.01      2.07      4.46             2.03   0.00         705.5                    0.17                 0.61
+      SIM06 touch+vision      64            0           0    64    0.44  -0.45   1.29       2.69      0.05      3.66             1.82   0.00         649.0                    0.14                 0.69
+      SIM07        touch      64            0           0    64    0.69  -0.39   1.52       1.86      0.06      2.50             1.26   0.00         563.5                    0.19                 0.62
+      SIM07 touch+vision      64            0           0    64    0.82  -0.57   0.94       0.13      0.05      1.35             0.09   0.02         562.0                    0.20                 0.70
+      SIM08        touch      64            1           0    63   -1.11  -2.17  -0.01       2.45      0.87      3.71             1.65   0.00         729.0                    0.23                 0.73
+      SIM08 touch+vision      64            0           0    64   -1.10  -2.40  -0.11       2.71      1.06      3.82             1.83   0.00         646.5                    0.17                 0.54
+      SIM09        touch      64            1           0    63   -1.87  -2.34  -0.64       1.00      0.11      3.54             0.67   0.07         681.0                    0.19                 0.60
+      SIM09 touch+vision      64            0           0    64    1.53  -0.11   2.93       2.81      0.06      3.44             1.89   0.00         657.5                    0.21                 0.65
+      SIM10        touch      64            0           0    64   -0.22  -1.21   0.73       2.31      0.43      3.51             1.56   0.00         759.5                    0.20                 0.90
+      SIM10 touch+vision      64            2           0    62    1.20  -0.95   3.19       3.84      0.78      5.54             2.59   0.00         698.0                    0.20                 0.48
+      SIM11        touch      64            0           0    64   -1.15  -4.32  -0.04       1.75      0.05      5.54             1.18   0.10         666.0                    0.20                 0.61
+      SIM11 touch+vision      64            0           0    64    0.83  -1.32   2.70       1.93      0.05      8.42             1.30   0.10         630.0                    0.17                 0.66
+      SIM12        touch      64            0           0    64    0.36  -0.96   1.60       2.27      0.05      3.60             1.53   0.05         789.5                    0.13                 0.60
+      SIM12 touch+vision      64            0           0    64   -0.18  -1.33   0.63       2.55      1.19      3.51             1.72   0.00         711.0                    0.18                 0.54
+      SIM13        touch      64            0           0    64   -0.38  -5.02   1.86       5.83      1.12     18.93             3.94   0.10         845.0                    0.12                 0.52
+      SIM13 touch+vision      64            1           0    63   -1.25  -2.18   0.68       1.92      0.05      5.43             1.30   0.07         706.0                    0.20                 0.63
+      SIM14        touch      64            0           0    64   -0.05  -1.20   2.01       1.11      0.05      4.57             0.75   0.10         779.0                    0.18                 0.53
+      SIM14 touch+vision      64            1           0    63    1.15   0.04   2.13       2.65      0.80      3.51             1.79   0.00         685.0                    0.18                 0.72
+      SIM15        touch      64            2           0    62   -1.53  -1.64   0.18       0.05      0.05      2.22             0.03   0.08         673.0                    0.24                 0.68
+      SIM15 touch+vision      64            1           0    63    0.15  -1.64   1.20       1.82      0.05      2.46             1.23   0.03         608.0                    0.15                 0.65
+      SIM16        touch      64            0           0    64    0.93   0.13   1.50       2.19      0.62      3.33             1.48   0.00         650.0                    0.22                 0.67
+      SIM16 touch+vision      64            1           0    63   -1.59  -2.60  -0.37       2.05      0.86      2.65             1.38   0.00         601.0                    0.15                 0.58
+      SIM17        touch      64            0           0    64   -0.10  -1.27   0.74       2.67      0.05      3.94             1.80   0.00         662.0                    0.16                 0.78
+      SIM17 touch+vision      64            0           0    64    0.33  -0.79   1.44       2.36      0.29      3.32             1.59   0.00         603.5                    0.16                 0.60
+      SIM18        touch      64            0           0    64   -0.01  -1.15   1.27       2.67      0.26      3.55             1.80   0.00         711.0                    0.17                 0.54
+      SIM18 touch+vision      64            1           0    63    1.08  -0.10   2.34       2.36      0.94      3.11             1.59   0.00         649.0                    0.14                 0.55
+      SIM19        touch      64            0           0    64   -0.83  -1.58  -0.08       1.91      1.17      2.65             1.29   0.00         632.5                    0.20                 0.64
+      SIM19 touch+vision      64            0           0    64   -0.40  -1.33   0.99       1.89      0.06      2.44             1.27   0.04         613.0                    0.16                 0.63
+      SIM20        touch      64            0           0    64    1.54   0.47   2.60       2.30      0.80      2.75             1.55   0.00         645.5                    0.17                 0.50
+      SIM20 touch+vision      64            1           0    63    0.31  -0.80   1.35       2.77      1.43      3.71             1.87   0.00         618.0                    0.15                 0.71
+/home/claude/tilt/data/../laptop/analyse.py:153: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations.
+  fig.tight_layout()
+
+Group (touch): bias mean -0.10 deg (SE 0.20); sigma mean 2.30 deg (SE 0.27); n = 20
+
+Group (touch+vision): bias mean 0.22 deg (SE 0.20); sigma mean 2.32 deg (SE 0.18); n = 20

@@ -1,0 +1,14 @@
+# macOS / editors
+.DS_Store
+**/.DS_Store
+~$*
+__pycache__/
+*.pyc
+
+# Real participant data stays local (the simulated data and the early pilot are kept)
+data/tilt_P[0-9]*.csv
+data/tilt_P[0-9]*.jsonl
+data/tilt_P[0-9]*_practice.jsonl
+
+# Written onto the board by esp32/calibrate.py; specific to one build
+tilt_cal.py
