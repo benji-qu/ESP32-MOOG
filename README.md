@@ -36,7 +36,7 @@ No extra parts were used: everything comes from the workshop kit.
 | BZ1 | Piezo buzzer | GPIO 7 |
 | R1, D1 | 220-330 ohm resistor and LED (optional) | GPIO 5, on while a block is running |
 
-![Circuit schematic](docs/images/circuit.png)
+![Circuit schematic](docs/images/minimoog_schematic.png)
 
 *All ground symbols are one net: the servo's supply ground is joined to the ESP32 ground.*
 
