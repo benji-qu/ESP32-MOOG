@@ -25,23 +25,40 @@ Audio (a tone whose pitch maps to the angle) is planned but not built. The inner
 
 No extra parts were used: everything comes from the workshop kit.
 
-| Part | Connection |
-|---|---|
-| ESP32-S3 board | MicroPython |
-| MPU6050 motion sensor, on the lid, edge-mounted | I2C: SDA GPIO 11, SCL GPIO 12 (address 0x68) |
-| Micro servo (SG90 type) | signal GPIO 21, own 5 V supply with a 470 uF capacitor, ground joined to the board |
-| LEFT push button | GPIO 4, to GND (internal pull-up, pressed = 0) |
-| RIGHT push button | GPIO 6, to GND (internal pull-up, pressed = 0) |
-| Piezo buzzer | GPIO 7 |
-| LED with a 220-330 ohm resistor (optional) | GPIO 5, on while a block is running |
+| Ref | Part | Connection |
+|---|---|---|
+| U1 | ESP32-S3 board | MicroPython |
+| U2 | MPU6050 motion sensor, on the lid, edge-mounted | I2C: SDA GPIO 11, SCL GPIO 12 (address 0x68), powered from 3V3 |
+| M1 | Micro servo (SG90 type) | signal GPIO 21; own 5 V supply, ground joined to the board |
+| C1 | 470 uF capacitor | across the servo's 5 V supply |
+| SW1 | LEFT push button | GPIO 4 to GND (internal pull-up, pressed = 0) |
+| SW2 | RIGHT push button | GPIO 6 to GND (internal pull-up, pressed = 0) |
+| BZ1 | Piezo buzzer | GPIO 7 |
+| R1, D1 | 220-330 ohm resistor and LED (optional) | GPIO 5, on while a block is running |
 
 ![Circuit schematic](docs/images/circuit.png)
 
+*All ground symbols are one net: the servo's supply ground is joined to the ESP32 ground.*
+
+Servo wiring close-up: [docs/images/servo_wiring.png](docs/images/servo_wiring.png).
+
+### The build
+
+A tin lid is the platform. A micro servo tilts it, and the MPU6050 sits on the lid with its X axis pointing up, so the tilt is `atan2(ay, ax)`.
+
+![Annotated photo of the build](docs/images/build_annotated.png)
+
+1. MPU6050 motion sensor, on the lid
+2. Tin lid: the tilting platform
+3. Micro servo
+4. ESP32-S3 on the breadboard
+5. LED (optional)
+6. Push button (the blue one is RIGHT, the yellow one LEFT)
+7. Piezo buzzer
+8. 5 V power module for the servo
+9. Spirit level, used for calibration
+
 ### Mechanics
-
-The platform is a tin lid that tilts on an axis and is pushed on one side by the servo. The sensor sits on the lid with its X axis pointing up, so the tilt is `atan2(ay, ax)`.
-
-![Platform drawing](docs/images/tilt_platform.png)
 
 The servo's pivot has about 4 degrees of slack, so the lid lags the command when it rises. Two things deal with it:
 
@@ -153,8 +170,12 @@ Run the full experiment on participants, measure the vision-alone threshold, bui
 
 ## Documents
 
-- `docs/presentation/MiniMoog_Presentation.pptx`: project presentation, with the experiment video and a cartoon (`docs/presentation/videos/`)
+- `docs/presentation/MiniMoog_Presentation.pptx`: project presentation with speaker notes
+- `docs/presentation/videos/experiment_video.mp4`: the platform in operation (captioned)
+- `docs/presentation/videos/cartoon.mp4`: a 39 s captioned rubber-hose cartoon of the project (an owl scientist runs the rig, a cat participant judges the tilt)
 - `docs/project-charter.pdf`: the original idea, data fields and milestones
+
+![Four panels from the cartoon: the question, touch only, the servo slack fix, and touch plus vision](docs/images/cartoon_panels.png)
 
 ## License
 

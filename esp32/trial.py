@@ -1,4 +1,4 @@
-# trial.py - Tilt-and-Judge experiment. Run calibrate.py first.
+# trial.py - MiniMoog experiment. Run calibrate.py first.
 # A platform tilts to a random angle; the participant rests a palm on it and presses LEFT or RIGHT for
 # "which side is lower". Blocks alternate between conditions: TOUCH only (eyes closed) and
 # TOUCH + VISION (eyes open, watching the platform). Every trial is logged as one CSV row.
@@ -82,7 +82,7 @@ def one_trial(target):
 def show_instructions():
     n_trials = N_BLOCKS * len(ANGLES) * REPS_PER_BLOCK
     print("=" * 60)
-    print("TILT-AND-JUDGE: how well can you feel which side is lower?")
+    print("MINIMOOG: how well can you feel which side is lower?")
     print("=" * 60)
     print("WHAT THIS IS")
     print("  A small platform tilts a little to the left or to the right. You judge")

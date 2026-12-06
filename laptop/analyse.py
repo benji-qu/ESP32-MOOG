@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tilt-and-Judge analysis: fit a psychometric curve to each participant.
+"""MiniMoog analysis: fit a psychometric curve to each participant.
 
 Usage:   python analyse.py data/tilt_P01.csv data/tilt_P02.csv --boot 1000 --out results
 Needs:   pip install numpy scipy pandas matplotlib

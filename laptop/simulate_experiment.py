@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""simulate_experiment.py - SIMULATED Tilt-and-Judge data (NOT real measurements).
+"""simulate_experiment.py - SIMULATED MiniMoog data (NOT real measurements).
 
 Writes one CSV per simulated participant in the same format trial.py produces (FULL mode, 128 trials:
 8 angles x 4 reps x 4 blocks, conditions in ABBA order, half the participants in the reverse order),

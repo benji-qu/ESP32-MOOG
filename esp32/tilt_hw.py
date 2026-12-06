@@ -1,5 +1,5 @@
-# tilt_hw.py - hardware layer for the Tilt-and-Judge project (ESP32-S3, MicroPython)
-# Shared by calibrate.py and trial.py. Copy all three files to the board.
+# tilt_hw.py - hardware layer for the MiniMoog project (ESP32-S3, MicroPython)
+# Shared by calibrate.py and trial.py. Store this file on the board; run the other scripts from the editor.
 
 from machine import Pin, I2C, PWM
 from math import atan2, sqrt, degrees
